@@ -1,5 +1,7 @@
 # ProctorLens
 
+![proctor-lens- technical overview](docs/figure.jpg)
+
 
 A Python machine-learning / computer-vision pipeline that turns webcam video into **time-stamped, explainable, observable events**: attention directed away from the screen, a phone visible, a second person present, and so on. It is a coursework ML/CV project, run locally: from the command line, or as a local web app (candidate exam page + proctor review dashboard, see [Web app](#web-app)) that runs the same pipeline.
 
